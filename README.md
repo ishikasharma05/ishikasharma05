@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Ishika Sharma 👋
 
-<!--
-**ishikasharma05/ishikasharma05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. IT Graduate | Navi Mumbai, India
+💻 Frontend Developer → AI Workflow Builder → DevOps (In Progress)
+🚀 I build things, break them, fix them, and document everything
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I Work With
+
+**Frontend:** HTML5 | CSS3 | JavaScript ES6+ | Responsive Design
+**AI & Automation:** Google AI Studio | Claude API | Prompt Engineering
+**Currently Learning:** Linux | Python | Docker | AWS
+**Tools:** Git | GitHub | VS Code
+
+---
+
+## 🔨 What I'm Building Right Now
+
+- 📂 DevOps learning journey — documented weekly
+- 🐍 Python automation scripts
+- ☁️ First AWS deployment (coming soon)
+
+---
+
+## 📌 Featured Projects
+
+| Project | What It Does | Stack |
+|--------|-------------|-------|
+| Bachat-Buddy | Personal finance tracker | PHP, JS |
+| AI Meeting Minutes | Auto-generates meeting summaries from audio/video | Google AI Studio |
+| Audio Transcript Detector | Finds mistakes between audio and transcript | Google AI Studio |
+
+---
+
+## 📊 My Learning Roadmap
+
+✅ Frontend Development
+✅ AI Workflow Building
+✅ Prompt Engineering
+🔄 Linux & Shell Scripting (In Progress)
+⬜ Python Automation
+⬜ Docker & Containers
+⬜ AWS Cloud
+⬜ CI/CD Pipelines
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn : https://ishikasharma05.github.io/ishikasharma.github.io/ 
+Portfolio : https://www.linkedin.com/in/ishika-sharma-connect/
