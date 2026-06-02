@@ -48,5 +48,5 @@
 
 ## 📫 Connect With Me
 
-LinkedIn : https://ishikasharma05.github.io/ishikasharma.github.io/ 
-Portfolio : https://www.linkedin.com/in/ishika-sharma-connect/
+Portfolio : https://ishikasharma05.github.io/ishikasharma.github.io/ 
+Linkedin : https://www.linkedin.com/in/ishika-sharma-connect/
